@@ -84,6 +84,6 @@ A rule-based chatbot that interacts with users using predefined responses.
 Clone the repository and run the desired project:
 
 ```bash
-python hangman.py
-python stock_tracker.py
-python chatbot.py
+python task1_hangman.py
+python task2_stock_tracker.py
+python task3_chatbot.py
